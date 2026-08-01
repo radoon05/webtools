@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="A fast, private, offline-ready toolbox for developers.">
+  <meta name="theme-color" content="#0b0d12">
+  <title>WebTools — Developer utilities, without the noise</title>
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="noise" aria-hidden="true"></div>
+  <header class="topbar">
+    <a class="brand" href="#" aria-label="WebTools home">
+      <span class="brand-mark">W/</span><span>WEBTOOLS</span>
+    </a>
+    <div class="top-actions">
+      <button class="icon-btn" id="themeToggle" type="button" aria-label="Switch theme" title="Switch theme (T)">◐</button>
+      <a class="github-link" href="https://github.com/" target="_blank" rel="noreferrer">View on GitHub ↗</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <p class="eyebrow"><span></span> LOCAL-FIRST DEVELOPER TOOLKIT</p>
+      <h1>Useful tools.<br><em>Zero nonsense.</em></h1>
+      <p class="hero-copy">Format, encode, generate, test and convert—all in your browser. Your data never leaves this device.</p>
+      <div class="privacy-pill"><span class="pulse"></span> 100% client-side · no tracking · works offline</div>
+    </section>
+
+    <section class="workspace" aria-label="Developer tools">
+      <aside class="tool-nav">
+        <div class="nav-heading">TOOLS <kbd>/</kbd></div>
+        <button class="nav-item active" data-tool="json"><span>01</span> JSON Formatter</button>
+        <button class="nav-item" data-tool="uuid"><span>02</span> UUID Generator</button>
+        <button class="nav-item" data-tool="base64"><span>03</span> Base64</button>
+        <button class="nav-item" data-tool="url"><span>04</span> URL Encoder</button>
+        <button class="nav-item" data-tool="regex"><span>05</span> Regex Tester</button>
+        <button class="nav-item" data-tool="hash"><span>06</span> SHA-256 Hash</button>
+        <button class="nav-item" data-tool="timestamp"><span>07</span> Timestamp</button>
+        <button class="nav-item" data-tool="password"><span>08</span> Password</button>
+      </aside>
+
+      <div class="tool-panel">
+        <div class="panel-header">
+          <div>
+            <p id="toolIndex">TOOL 01</p>
+            <h2 id="toolTitle">JSON Formatter</h2>
+          </div>
+          <button class="secondary-btn" id="clearBtn" type="button">Clear</button>
+        </div>
+        <p class="tool-description" id="toolDescription">Format, validate, or minify JSON instantly.</p>
+        <div id="toolContent"></div>
+      </div>
+    </section>
+
+    <section class="features">
+      <article><span>⌁</span><h3>Private by default</h3><p>Everything runs locally. Nothing is uploaded or stored on a server.</p></article>
+      <article><span>⚡</span><h3>Instant results</h3><p>No accounts, loading screens, rate limits, or unnecessary steps.</p></article>
+      <article><span>⌘</span><h3>Keyboard friendly</h3><p>Press <kbd>/</kbd> to find a tool, <kbd>T</kbd> to switch theme, and <kbd>Ctrl Enter</kbd> to run.</p></article>
+    </section>
+  </main>
+
+  <footer><span>WEBTOOLS / OPEN SOURCE</span><span>BUILT FOR THE WEB · 2026</span></footer>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="app.js"></script>
+</body>
+</html>
